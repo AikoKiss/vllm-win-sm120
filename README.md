@@ -182,3 +182,9 @@ $env:VLLM_PLE_ASYNC_PREFETCH = "1"               # overlap PLE reads behind Laye
 .\.venv\Scripts\python.exe .\test_dual_ssd_ple.py
 .\.venv\Scripts\python.exe .\test_optane_and_direct_gpu.py
 ```
+
+---
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE), the same license as upstream [vLLM](https://github.com/vllm-project/vllm). The released wheel also bundles Microsoft DirectStorage 1.4.0 redistributable DLLs, which remain under Microsoft's DirectStorage license.
