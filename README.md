@@ -22,6 +22,7 @@ Every optimization in this project was designed around **strictly lossless numer
 
 ```text
 vllm-win-sm120\
+├── HANDOFF.md                                   # Current state, rebuild steps, knobs, gotchas (start here)
 ├── vllm-0.34.0-win-sm120-directple-basalt.patch # Unified git diff of all changes against upstream vLLM (incl. new files)
 ├── cuda-shim-cuda.h.patch                       # 2-line alignment fix applied to CUDA 13.4 cuda.h for MSVC
 ├── build_vllm_sm120.bat                         # Incremental/full wheel build script (uses subst V: for MAX_PATH)
