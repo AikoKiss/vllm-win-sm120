@@ -1,0 +1,16 @@
+# Local environment and build outputs
+.venv/
+dist/
+*.log
+__pycache__/
+*.pyc
+truenas-kv-server/target/
+.graphflow/
+
+# Large third-party trees (fetched separately, see README "Reproducing the build")
+vllm-source/
+vllm-windows-build/
+basalt-ref/
+directstorage/
+cuda-shim/
+tools/
